@@ -1,0 +1,62 @@
+# ---------- Node / Vite ----------
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.log
+.dev-server*.log
+
+# ---------- Rust / Tauri ----------
+target/
+src-tauri/target/
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---------- Local DBs / dumps ----------
+*.sqlite
+*.sqlite3
+*.db
+
+# ---------- 敏感 / 用户数据（浏览器 profile、调试截图、临时缓存） ----------
+.boss-crawler-profile/
+.boss-crawler-profile-*/
+.jd-browser-profile/
+.outlook-reply-profile/
+.email-web-debug/
+.boss-vision-debug/
+.tmp-boss-helper-read/
+.tmp-boss-helper.zip
+.tmp-skill-install/
+boss_screen*.png
+
+# ---------- 环境变量与本地配置 ----------
+.env
+.env.*
+!.env.example
+
+# ---------- 编辑器 / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+~WRL*.tmp
+
+# ---------- 交付物（Word / PPT / 报告 / 项目日志） ----------
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+*.pdf
+
+# ---------- 演示与截图素材 ----------
+所需图片/
+
+# ---------- Agents / Skills 私有配置（若含个人凭据） ----------
+.agents/
